@@ -1,0 +1,10 @@
+document.getElementById('btn').addEventListener('click', function() {
+    const msg = document.getElementById('message');
+    msg.innerHTML = "Shabash! JavaScript bhi kaam kar rahi hai. 🎉";
+    
+    // Thoda animation effect
+    this.style.transform = "scale(1.1)";
+    setTimeout(() => {
+        this.style.transform = "scale(1)";
+    }, 200);
+});
